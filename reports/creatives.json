@@ -1,0 +1,76 @@
+{
+  "creatives": [
+    {
+      "campaign_name": "Prospecting_EU",
+      "variant": 1,
+      "headline": "Refresh your look with Prospecting_EU",
+      "primary_text": "Discover our latest collection and save today. Shop now and enjoy fast delivery in DE.",
+      "cta": "Shop Now",
+      "rationale": "Adds clarity and benefit, keeps original message tone."
+    },
+    {
+      "campaign_name": "Prospecting_EU",
+      "variant": 2,
+      "headline": "Limited\u2011time offer for broad",
+      "primary_text": "Act today and get an exclusive deal before it ends.",
+      "cta": "Grab the Offer",
+      "rationale": "Adds urgency and audience specificity."
+    },
+    {
+      "campaign_name": "Prospecting_EU",
+      "variant": 3,
+      "headline": "Don't miss our bestsellers",
+      "primary_text": "See what customers love most and find your next favorite item.",
+      "cta": "View Bestsellers",
+      "rationale": "Uses social proof and discovery framing."
+    },
+    {
+      "campaign_name": "Retargeting_US",
+      "variant": 1,
+      "headline": "Refresh your look with Retargeting_US",
+      "primary_text": "Discover our latest collection and save today. Shop now and enjoy fast delivery in US.",
+      "cta": "Shop Now",
+      "rationale": "Adds clarity and benefit, keeps original message tone."
+    },
+    {
+      "campaign_name": "Retargeting_US",
+      "variant": 2,
+      "headline": "Limited\u2011time offer for warm",
+      "primary_text": "Act today and get an exclusive deal before it ends.",
+      "cta": "Grab the Offer",
+      "rationale": "Adds urgency and audience specificity."
+    },
+    {
+      "campaign_name": "Retargeting_US",
+      "variant": 3,
+      "headline": "Don't miss our bestsellers",
+      "primary_text": "See what customers love most and find your next favorite item.",
+      "cta": "View Bestsellers",
+      "rationale": "Uses social proof and discovery framing."
+    },
+    {
+      "campaign_name": "Prospecting_US",
+      "variant": 1,
+      "headline": "Refresh your look with Prospecting_US",
+      "primary_text": "Discover our latest collection and save today. Shop now and enjoy fast delivery in US.",
+      "cta": "Shop Now",
+      "rationale": "Adds clarity and benefit, keeps original message tone."
+    },
+    {
+      "campaign_name": "Prospecting_US",
+      "variant": 2,
+      "headline": "Limited\u2011time offer for broad",
+      "primary_text": "Act today and get an exclusive deal before it ends.",
+      "cta": "Grab the Offer",
+      "rationale": "Adds urgency and audience specificity."
+    },
+    {
+      "campaign_name": "Prospecting_US",
+      "variant": 3,
+      "headline": "Don't miss our bestsellers",
+      "primary_text": "See what customers love most and find your next favorite item.",
+      "cta": "View Bestsellers",
+      "rationale": "Uses social proof and discovery framing."
+    }
+  ]
+}

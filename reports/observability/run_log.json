@@ -1,0 +1,141 @@
+[
+  {
+    "timestamp": "2025-11-27T07:37:25.190479",
+    "event": "orchestrator_start",
+    "payload": {
+      "query": "Analyze ROAS drop in last 7 days"
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:37:25.191480",
+    "event": "planner_output",
+    "payload": {
+      "subtasks": [
+        {
+          "id": "load_data",
+          "agent": "data"
+        },
+        {
+          "id": "analyze_roas_trend",
+          "agent": "insight"
+        },
+        {
+          "id": "validate_roas_hypotheses",
+          "agent": "evaluator"
+        },
+        {
+          "id": "detect_low_ctr",
+          "agent": "insight"
+        },
+        {
+          "id": "improve_creatives",
+          "agent": "creative"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:37:25.232375",
+    "event": "data_summary",
+    "payload": {
+      "by_date_rows": 14,
+      "by_campaign_rows": 3,
+      "by_campaign_date_rows": 42
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:37:25.251753",
+    "event": "insights_generated",
+    "payload": {
+      "num_hypotheses": 7
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:37:25.268617",
+    "event": "hypotheses_validated",
+    "payload": {
+      "num_validated": 7
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:37:25.291855",
+    "event": "creatives_generated",
+    "payload": {
+      "num_creatives": 9
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:37:25.335457",
+    "event": "orchestrator_end",
+    "payload": {
+      "insights_path": "reports\\insights.json",
+      "creatives_path": "reports\\creatives.json",
+      "report_path": "reports\\report.md"
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:43:30.609431",
+    "event": "orchestrator_start",
+    "payload": {
+      "query": "Analyze ROAS drop in last 7 days"
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:43:30.631019",
+    "event": "planner_output",
+    "payload": {
+      "subtasks": [
+        {
+          "id": "load_data",
+          "agent": "data"
+        },
+        {
+          "id": "analyze_roas_trend",
+          "agent": "insight"
+        },
+        {
+          "id": "validate_roas_hypotheses",
+          "agent": "evaluator"
+        },
+        {
+          "id": "detect_low_ctr",
+          "agent": "insight"
+        },
+        {
+          "id": "improve_creatives",
+          "agent": "creative"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:43:30.673433",
+    "event": "data_summary",
+    "payload": {
+      "by_date_rows": 14,
+      "by_campaign_rows": 3,
+      "by_campaign_date_rows": 42
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:43:30.695639",
+    "event": "insights_generated",
+    "payload": {
+      "num_hypotheses": 7
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:43:30.717496",
+    "event": "hypotheses_validated",
+    "payload": {
+      "num_validated": 7
+    }
+  },
+  {
+    "timestamp": "2025-11-27T07:43:30.744560",
+    "event": "creatives_generated",
+    "payload": {
+      "num_creatives": 9
+    }
+  }
+]

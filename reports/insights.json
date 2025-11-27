@@ -1,0 +1,137 @@
+{
+  "hypotheses": [
+    {
+      "id": "roas_drop_3",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 23% from 2024-01-03 to 2024-01-04.",
+      "signals": {
+        "prev_roas": 13.899314148341933,
+        "curr_roas": 10.666489095011283,
+        "drop_pct": 0.23258881832786676,
+        "prev_date": "2024-01-03",
+        "curr_date": "2024-01-04"
+      },
+      "initial_confidence": 0.3488832274918001,
+      "final_confidence": 0.7325888183278668,
+      "evidence": {
+        "prev_roas": 13.899314148341933,
+        "curr_roas": 10.666489095011283,
+        "drop_pct": 0.23258881832786676
+      }
+    },
+    {
+      "id": "roas_drop_5",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 61% from 2024-01-05 to 2024-01-06.",
+      "signals": {
+        "prev_roas": 19.352278606965175,
+        "curr_roas": 7.464122657580921,
+        "drop_pct": 0.614302645741444,
+        "prev_date": "2024-01-05",
+        "curr_date": "2024-01-06"
+      },
+      "initial_confidence": 0.921453968612166,
+      "final_confidence": 1.0,
+      "evidence": {
+        "prev_roas": 19.352278606965175,
+        "curr_roas": 7.464122657580921,
+        "drop_pct": 0.614302645741444
+      }
+    },
+    {
+      "id": "roas_drop_6",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 50% from 2024-01-06 to 2024-01-07.",
+      "signals": {
+        "prev_roas": 7.464122657580921,
+        "curr_roas": 3.7556748657760024,
+        "drop_pct": 0.49683639483582726,
+        "prev_date": "2024-01-06",
+        "curr_date": "2024-01-07"
+      },
+      "initial_confidence": 0.7452545922537409,
+      "final_confidence": 0.9968363948358272,
+      "evidence": {
+        "prev_roas": 7.464122657580921,
+        "curr_roas": 3.7556748657760024,
+        "drop_pct": 0.49683639483582726
+      }
+    },
+    {
+      "id": "roas_drop_9",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 18% from 2024-01-09 to 2024-01-10.",
+      "signals": {
+        "prev_roas": 7.833407012727146,
+        "curr_roas": 6.39417124134165,
+        "drop_pct": 0.183730497987291,
+        "prev_date": "2024-01-09",
+        "curr_date": "2024-01-10"
+      },
+      "initial_confidence": 0.2755957469809365,
+      "final_confidence": 0.683730497987291,
+      "evidence": {
+        "prev_roas": 7.833407012727146,
+        "curr_roas": 6.39417124134165,
+        "drop_pct": 0.183730497987291
+      }
+    },
+    {
+      "id": "roas_drop_10",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 33% from 2024-01-10 to 2024-01-11.",
+      "signals": {
+        "prev_roas": 6.39417124134165,
+        "curr_roas": 4.315209241499564,
+        "drop_pct": 0.3251339260982742,
+        "prev_date": "2024-01-10",
+        "curr_date": "2024-01-11"
+      },
+      "initial_confidence": 0.4877008891474113,
+      "final_confidence": 0.8251339260982742,
+      "evidence": {
+        "prev_roas": 6.39417124134165,
+        "curr_roas": 4.315209241499564,
+        "drop_pct": 0.3251339260982742
+      }
+    },
+    {
+      "id": "roas_drop_11",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 32% from 2024-01-11 to 2024-01-12.",
+      "signals": {
+        "prev_roas": 4.315209241499564,
+        "curr_roas": 2.947765871189709,
+        "drop_pct": 0.3168892384543233,
+        "prev_date": "2024-01-11",
+        "curr_date": "2024-01-12"
+      },
+      "initial_confidence": 0.47533385768148495,
+      "final_confidence": 0.8168892384543234,
+      "evidence": {
+        "prev_roas": 4.315209241499564,
+        "curr_roas": 2.947765871189709,
+        "drop_pct": 0.3168892384543233
+      }
+    },
+    {
+      "id": "roas_drop_13",
+      "type": "roas_drop",
+      "text": "ROAS dropped by 53% from 2024-01-13 to 2024-01-14.",
+      "signals": {
+        "prev_roas": 9.520258459053277,
+        "curr_roas": 4.475503783249694,
+        "drop_pct": 0.5298968192408978,
+        "prev_date": "2024-01-13",
+        "curr_date": "2024-01-14"
+      },
+      "initial_confidence": 0.7948452288613468,
+      "final_confidence": 1.0,
+      "evidence": {
+        "prev_roas": 9.520258459053277,
+        "curr_roas": 4.475503783249694,
+        "drop_pct": 0.5298968192408978
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+python: "3.10"
+random_seed: 42
+confidence_min: 0.6
+use_sample_data: true
+
+seed: 42
+dataset_mode: sample   # 'sample' or 'full'
+
+paths:
+  sample_dataset: data/sample_facebook_ads.csv
+  full_dataset: data/synthetic_fb_ads_undergarments.csv
+  logs_dir: logs
+  reports_dir: reports
+
+thresholds:
+  roas_drop_pct: 0.15         # 15% drop
+  low_ctr_threshold: 0.012    # 1.2% CTR
+  min_impressions: 500
+
+reporting:
+  top_n_hypotheses: 5
+  top_n_creatives: 10
